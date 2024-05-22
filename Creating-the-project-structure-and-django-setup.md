@@ -1,1 +1,0 @@
-Creating the project structure and django setup
